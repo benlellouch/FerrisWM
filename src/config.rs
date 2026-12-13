@@ -42,6 +42,7 @@ pub static ACTION_MAPPINGS: &[ActionMapping] = &[
     binding!(xkb::Keysym::s, [MOD, SHIFT], ActionEvent::Spawn("flameshot gui")),
     binding!(xkb::Keysym::space, [MOD], ActionEvent::Spawn("rofi -show drun")),
     binding!(xkb::Keysym::r, [MOD,SHIFT], ActionEvent::Spawn("pkill -x FerrisWM")), // Reload the WM
+    binding!(xkb::Keysym::Escape, [MOD], ActionEvent::Spawn("betterlockscreen -l blur")),
 
 
     // ==================== MULTIMEDIA BINDINGS ====================
